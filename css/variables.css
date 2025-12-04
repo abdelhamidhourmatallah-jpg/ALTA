@@ -1,0 +1,17 @@
+:root {
+    /* Brand Colors - Education Theme */
+    --primary-color: #1A5276;    /* Darker blue for education */
+    --secondary-color: #E67E22;  /* Orange for energy/creativity */
+    --accent-color: #2ECC71;     /* Green for growth/learning */
+    --light-color: #F8F9FA;      /* Light background */
+    --dark-color: #2C3E50;       /* Dark blue for text */
+    
+    /* Text Colors */
+    --text-primary: #2C3E50;
+    --text-secondary: #566573;
+    --text-light: #FFFFFF;
+    
+    /* Fonts */
+    --font-main: 'Inter', 'Segoe UI', sans-serif;
+    --font-heading: 'Montserrat', 'Arial', sans-serif;
+}
